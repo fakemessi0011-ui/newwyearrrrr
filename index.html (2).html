@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#17142d">
+<title>Happy New Year 2027 | Swikriti &amp; Sangye</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700;800&display=swap');
+:root{--night:#17142d;--purple:#30234c;--gold:#f6d27b;--pink:#f3b8ce;--cream:#fff8e8;--muted:#d3c9df}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--night);color:var(--cream);font-family:'DM Sans',sans-serif;overflow-x:hidden}button{font:inherit}
+.sky{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:0;background:radial-gradient(ellipse at 50% 20%,#4a3560 0%,#26203f 38%,#17142d 75%)}.sky:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,#17142d 100%)}
+.star{position:absolute;width:3px;height:3px;border-radius:50%;background:#fff4cb;box-shadow:0 0 9px 2px #f6d27b88;animation:twinkle 2.5s ease-in-out infinite alternate}@keyframes twinkle{to{opacity:.2;transform:scale(.55)}}
+main,footer{position:relative;z-index:1}.hero{min-height:100svh;display:flex;align-items:center;justify-content:center;text-align:center;padding:60px 20px 70px;position:relative}.hero-inner{max-width:900px}.topline{font-size:.75rem;letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}h1,h2{font-family:'Playfair Display',Georgia,serif}h1{font-size:clamp(3.4rem,10vw,7.5rem);line-height:.98;margin:20px 0 8px;font-weight:700;letter-spacing:-.045em;background:linear-gradient(110deg,#fff7dc,#f6d27b 45%,#f3b8ce 85%);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:0 12px 45px #f6d27b12}.year{font-family:'Playfair Display',serif;font-size:clamp(2.6rem,8vw,5rem);color:#fff2cb;letter-spacing:.12em;text-shadow:0 0 35px #e6b85c66;margin:0 0 20px}.names{font-family:'Playfair Display',serif;font-size:clamp(1.6rem,4vw,2.4rem);color:var(--pink);margin:0 0 16px}.intro{max-width:620px;margin:0 auto;color:#ded5e7;line-height:1.8;font-size:1.02rem}
+.bloom{display:flex;align-items:center;justify-content:center;gap:clamp(4px,4vw,35px);height:210px;margin:12px auto 8px}.flower{position:relative;width:130px;height:160px;cursor:pointer;transform-origin:50% 90%;animation:sway 4s ease-in-out infinite;filter:drop-shadow(0 10px 16px #0005)}.flower:nth-child(2){animation-delay:-1.7s;transform:scale(.82)}.flower:nth-child(3){animation-delay:-2.8s;transform:scale(.92)}@keyframes sway{0%,100%{rotate:-4deg}50%{rotate:5deg}}.flower-head{position:absolute;width:100px;height:100px;left:15px;top:0}.petals{position:absolute;inset:0}.petals i{position:absolute;left:36px;top:2px;width:28px;height:48px;border-radius:60% 60% 45% 45%;background:linear-gradient(#ffe18a,#e9a936);transform-origin:50% 48px;box-shadow:inset 0 -4px 6px #a9682522}.sun .petals i:nth-child(1){transform:rotate(0deg)}.sun .petals i:nth-child(2){transform:rotate(45deg)}.sun .petals i:nth-child(3){transform:rotate(90deg)}.sun .petals i:nth-child(4){transform:rotate(135deg)}.sun .petals i:nth-child(5){transform:rotate(180deg)}.sun .petals i:nth-child(6){transform:rotate(225deg)}.sun .petals i:nth-child(7){transform:rotate(270deg)}.sun .petals i:nth-child(8){transform:rotate(315deg)}.daisy .petals i{background:#fffdf5;width:24px;height:45px;left:38px;transform-origin:50% 46px}.daisy .petals i:nth-child(1){transform:rotate(0deg)}.daisy .petals i:nth-child(2){transform:rotate(45deg)}.daisy .petals i:nth-child(3){transform:rotate(90deg)}.daisy .petals i:nth-child(4){transform:rotate(135deg)}.daisy .petals i:nth-child(5){transform:rotate(180deg)}.daisy .petals i:nth-child(6){transform:rotate(225deg)}.daisy .petals i:nth-child(7){transform:rotate(270deg)}.daisy .petals i:nth-child(8){transform:rotate(315deg)}.center{position:absolute;width:45px;height:45px;left:28px;top:28px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#98603a,#4c2d2c);border:4px dotted #d89c43}.daisy .center{width:34px;height:34px;left:33px;top:34px;border:0;background:radial-gradient(circle at 35% 30%,#fff09d,#e7a52c)}.stem{position:absolute;left:63px;top:83px;height:72px;width:5px;background:linear-gradient(90deg,#608c65,#a7c47f);border-radius:5px;transform:rotate(2deg)}.leaf{position:absolute;left:62px;top:113px;width:34px;height:17px;background:#8eb47d;border-radius:100% 0 100% 0;transform:rotate(-22deg)}.leaf.second{left:35px;top:133px;transform:scaleX(-1) rotate(-22deg)}
+.actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:25px auto 0}.btn{border:1px solid #ffffff30;border-radius:99px;padding:14px 22px;color:#fff7e8;background:#ffffff12;cursor:pointer;transition:.2s;font-weight:600;backdrop-filter:blur(8px)}.btn:hover{transform:translateY(-3px);background:#ffffff22}.btn.gold{background:linear-gradient(120deg,#f2d17e,#dcae59);color:#352744;border:0;box-shadow:0 8px 30px #e8ba6540}.section{max-width:1000px;margin:0 auto;padding:65px 22px}.note{max-width:750px;margin:auto;border:1px solid #ffffff22;background:linear-gradient(140deg,#ffffff12,#ffffff08);border-radius:28px;padding:clamp(28px,6vw,55px);box-shadow:0 25px 70px #0002;position:relative;overflow:hidden}.note:before{content:"✿";position:absolute;right:22px;top:8px;color:#f3b8ce30;font-size:6rem}.kicker{text-align:center;text-transform:uppercase;letter-spacing:.2em;font-size:.72rem;color:var(--gold)}h2{text-align:center;font-size:clamp(2rem,5vw,3.1rem);margin:12px 0 28px;color:#fff0cb}.note p{font-family:'Playfair Display',Georgia,serif;font-size:1.1rem;line-height:1.95;color:#e9e0ed;margin:0 0 14px}.signature{color:var(--pink)!important;margin-top:22px!important}
+.wishes{text-align:center}.wishes>p{color:var(--muted);line-height:1.8;max-width:600px;margin:0 auto}.wish-grid{display:flex;justify-content:center;flex-wrap:wrap;gap:14px;margin:32px auto}.wish{min-width:155px;padding:20px 17px;border-radius:20px;border:1px solid #ffffff24;background:#ffffff0d;color:var(--cream);cursor:pointer;transition:.2s}.wish:hover{transform:translateY(-5px);background:#ffffff18}.wish span{display:block;font-size:2.1rem;margin-bottom:8px}.wish small{color:#cfc4d8}.surprise{display:none;max-width:600px;margin:22px auto 0;padding:25px;border-radius:22px;background:linear-gradient(120deg,#fff1c9,#f5c5d6);color:#49334b;line-height:1.8;box-shadow:0 15px 40px #0003;animation:pop .5s ease both}.surprise.show{display:block}@keyframes pop{from{opacity:0;transform:translateY(10px) scale(.97)}to{opacity:1;transform:none}}
+footer{text-align:center;padding:28px 20px 45px;color:#b9aec7;font-size:.9rem}footer b{color:var(--pink)}.confetti{position:fixed;z-index:8;top:-15px;pointer-events:none;animation:confettiFall linear forwards}@keyframes confettiFall{to{transform:translate3d(var(--x),110vh,0) rotate(850deg);opacity:.15}}.heart{position:fixed;z-index:10;pointer-events:none;animation:heartRise 1.4s ease-out forwards;font-size:22px}@keyframes heartRise{to{transform:translateY(-100px) scale(1.5);opacity:0}}
+@media(max-width:600px){.hero{padding-top:65px}.bloom{height:175px;gap:0}.flower{scale:.82}.flower:nth-child(2){scale:.72;margin:0 -20px}.actions .btn{width:100%;max-width:290px}.note{border-radius:22px}.note p{font-size:1.02rem}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="sky" id="sky" aria-hidden="true"></div>
+<main>
+<section class="hero">
+ <div class="hero-inner">
+  <div class="topline">A brand new chapter begins ✨</div>
+  <h1>Happy New Year</h1>
+  <div class="year">2027</div>
+  <p class="names">For Swikriti &amp; Sangye 💗</p>
+  <p class="intro">Two wonderful sisters, one whole lot of love. May this new year bring you sunshine in your hearts, flowers in your path, and countless little reasons to smile.</p>
+  <div class="bloom" aria-label="Sunflowers and daisies for Swikriti and Sangye">
+   <div class="flower sun" role="button" tabindex="0" aria-label="Sunflower"><div class="flower-head"><div class="petals"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="center"></div></div><div class="stem"></div><div class="leaf"></div><div class="leaf second"></div></div>
+   <div class="flower daisy" role="button" tabindex="0" aria-label="Daisy"><div class="flower-head"><div class="petals"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="center"></div></div><div class="stem"></div><div class="leaf"></div><div class="leaf second"></div></div>
+   <div class="flower sun" role="button" tabindex="0" aria-label="Sunflower"><div class="flower-head"><div class="petals"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="center"></div></div><div class="stem"></div><div class="leaf"></div><div class="leaf second"></div></div>
+  </div>
+  <div class="actions">
+   <button class="btn gold" id="surpriseBtn">Open Your New Year Surprise 💌</button>
+   <button class="btn" id="celebrateBtn">Let’s Celebrate! 🎉</button>
+   <button class="btn" id="magicBtn">A Little More Magic ✨</button>
+  </div>
+  <div class="surprise" id="surprise">My wish for you both: may 2027 be gentle when life gets difficult, exciting when new doors open, and full of laughter in the ordinary moments. Never forget how loved you are. 🌻🌼</div>
+ </div>
+</section>
+<section class="section">
+ <article class="note">
+  <div class="kicker">A little New Year note</div>
+  <h2>Dear Swikriti &amp; Sangye,</h2>
+  <p>As 2027 begins, I just want you both to know how grateful I am to have you in my life.</p>
+  <p>May you be like sunflowers — always turning towards the light, growing stronger, and finding reasons to shine even after cloudy days.</p>
+  <p>And may you be like daisies — bringing joy wherever you bloom, finding beauty in little things, and reminding everyone that the simplest moments can be the sweetest.</p>
+  <p>I hope this year brings you beautiful memories, new adventures, good health, success in everything you work for, and happiness that stays long after the celebrations are over.</p>
+  <p>Whatever 2027 brings, keep believing in yourselves, keep smiling, and never stop blooming. I’ll always be cheering for you both.</p>
+  <p class="signature">Happy New Year, my wonderful sisters! ❤️<br>With lots of love,<br>Your brother</p>
+ </article>
+</section>
+<section class="section wishes">
+ <div class="kicker">A garden of wishes for 2027</div>
+ <h2>May Your Year Bloom Beautifully 🌷</h2>
+ <p>Tap a little wish below and send some New Year magic into the world.</p>
+ <div class="wish-grid">
+  <button class="wish" data-emoji="🌻"><span>🌻</span><strong>Sunshine</strong><br><small>Bright days &amp; warm hearts</small></button>
+  <button class="wish" data-emoji="🌼"><span>🌼</span><strong>Happiness</strong><br><small>Little joys every day</small></button>
+  <button class="wish" data-emoji="🌷"><span>🌷</span><strong>New beginnings</strong><br><small>Dreams growing beautifully</small></button>
+  <button class="wish" data-emoji="✨"><span>✨</span><strong>Good luck</strong><br><small>Wonderful things ahead</small></button>
+ </div>
+</section>
+</main>
+<footer>Made with love, just for <b>Swikriti &amp; Sangye</b> ❤️<br><small>Here’s to a bright, beautiful, flower-filled 2027!</small></footer>
+<script>
+const sky=document.getElementById('sky');
+for(let i=0;i<95;i++){const s=document.createElement('i');s.className='star';s.style.left=Math.random()*100+'%';s.style.top=Math.random()*100+'%';s.style.animationDelay=Math.random()*3+'s';s.style.opacity=.3+Math.random()*.7;s.style.transform=`scale(${.5+Math.random()*1.5})`;sky.appendChild(s)}
+function celebrate(amount=90){const symbols=['✦','✧','🌸','🌼','✨','•'];for(let i=0;i<amount;i++){const c=document.createElement('span');c.className='confetti';c.textContent=symbols[Math.floor(Math.random()*symbols.length)];c.style.left=Math.random()*100+'vw';c.style.color=['#f6d27b','#f3b8ce','#fff8e8','#b9d8a6'][Math.floor(Math.random()*4)];c.style.fontSize=(9+Math.random()*17)+'px';c.style.animationDuration=(3+Math.random()*4)+'s';c.style.animationDelay=Math.random()*.8+'s';c.style.setProperty('--x',((Math.random()-.5)*220)+'px');document.body.appendChild(c);setTimeout(()=>c.remove(),8500)}}
+function heart(x,y,emoji='♥'){const h=document.createElement('span');h.className='heart';h.textContent=emoji;h.style.left=x+'px';h.style.top=y+'px';h.style.color='#f3b8ce';document.body.appendChild(h);setTimeout(()=>h.remove(),1500)}
+document.getElementById('surpriseBtn').addEventListener('click',()=>{const n=document.getElementById('surprise');n.classList.toggle('show');document.getElementById('surpriseBtn').textContent=n.classList.contains('show')?'Hide Your Surprise 💌':'Open Your New Year Surprise 💌';if(n.classList.contains('show'))celebrate(30)});
+document.getElementById('celebrateBtn').addEventListener('click',()=>celebrate(150));
+document.getElementById('magicBtn').addEventListener('click',()=>celebrate(55));
+document.querySelectorAll('.flower,.wish').forEach(el=>el.addEventListener('click',e=>{const r=el.getBoundingClientRect();heart(e.clientX||r.left+r.width/2,e.clientY||r.top+r.height/2,el.dataset.emoji||'♥');celebrate(7)}));
+setInterval(()=>{if(Math.random()>.45)celebrate(4)},9000);
+</script>
+</body>
+</html>
